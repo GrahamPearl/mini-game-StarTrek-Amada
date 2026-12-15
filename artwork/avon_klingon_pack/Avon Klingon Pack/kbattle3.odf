@@ -1,0 +1,155 @@
+#include "battle.odf"
+
+//Name of Ship class in Ship Display window & in edit mode & tooltip
+unitName = "Che'Var Class"
+
+//tooltips
+tooltip = "Che'Var Class - Gunship"
+verboseTooltip = "A heavilly armed prototype gunship. Little is known about this rare vessel....."
+
+//Race which can build ship & starting race of ship
+race = "klingon"
+
+//Amount of time required to build ship
+buildTime = 35.0
+
+//Number of officers required to build this ship
+officerCost = 12
+
+//Number of crew required to build ship & Starting crew
+crewCost = 600
+
+// don't use the horrible old % crew loss on damage
+saneCrewLossMethod = 1
+
+//Dilithium Cost to build
+dilithiumCost = 490
+
+//Metal Cost to build
+metalCost = 180
+
+//Max Shield Strength & Begining Shield Strength <500
+maxHealth = 1420
+
+// Hitpoints
+
+shieldGeneratorHitPoints = 360
+enginesHitPoints = 320
+weaponsHitPoints = 340
+lifeSupportHitPoints = 360
+sensorsHitPoints = 320
+
+//Rate at which shield recharges (points per second... we think)
+shieldRate = 7.65
+
+//Maximum Value of Special Energy
+maxSpecialEnergy = 2000
+
+//Rate at which special energy recharges (points per second... we think)
+specialEnergyRate = 10
+
+//**********************************************************************
+//**********************************************************************
+
+//**********************************************************************
+//AI system parameters
+//These parameters influence how the AI evaluates and compares craft.
+
+//An abstract number that represents how much extra strength must be
+//used to attack this craft due to its weapons. 
+// (0.0=no weapons, 0.5 = average weapons, 1.0=many good weapons)
+attackPower = 1.00f
+
+//The normalized intrinsic value of a target.  High value craft make good
+//attack targets. (0.0=lowest value, 1.0=highest value)
+intrinsicValue = 0.50f
+
+//**********************************************************************
+//SHIP NAMES
+
+//Possible Craft Names
+possibleCraftNames = 
+	"IKS JeH'jhong" "IKS Che'Var" "IKS Ta'rom" "IKS Che'Dugh"
+	"IKS Vangshu'a'" "IKS Ho'a'chaID" "IKS Ghol'quS" "IKS QIghpej"
+	"IKS Satlh'QaH" "IKS Che'nov" "IKS Nov'Hoch" "IKS Loj'boq"
+	"IKS LoS'SaD" "IKS Qetbogh" "IKS Pe'egh" "IKS PoHmey'vav"     
+	"IKS Giz'ta'bek" "IKS Kempec" "IKS Kang" 
+	"IKS HI'a'pIm" "IKS Yinlu'taH" "IKS BajnISlu'" "IKS QaStaHvIS"    
+
+
+
+//**********************************************************************
+//ART PARAMETERS & WEAPON NAMES
+
+// Phaser
+weapon1 = "kbphas"
+weaponHardpoints1 = "hp03" "hp06" "hp07" "hp016" "hp17" "hp47" "hp22" "hp21" "hp19" "hp18"
+
+// Photon Torpedo
+weapon2 = "kbattlephot"
+weaponHardpoints2 = "hp04" 
+
+// Self Destruct
+weapon3 = "gselfdes"
+weaponHardpoints3 = "hp33"
+
+// Plasma Cannon
+weapon4 = "gplasmac"
+weaponHardpoints4 = "hp05"
+
+weapon5 = "kbattlephot"
+weaponHardpoints5 = "hp05" 
+
+weapon6 = "kc3pulse"
+weaponHardpoints6 = "hp09" "hp13"
+
+// Pulse Phaser
+weapon7 = "kc3pulse"
+weaponHardpoints7 = "hp08" "hp12"
+
+weapon8 = "kc3pulse"
+weaponHardpoints8 = "hp10" "hp14"
+
+// Pulse Phaser
+weapon9 = "kc3pulse"
+weaponHardpoints9 = "hp11" "hp15"
+
+weapon10 = "gpoleron"
+weaponHardpoints10 = "hp04"
+
+//weapon11 = "gstellax"
+//weaponHardpoints11 = "hp29"
+
+//weapon12 = "gstellax"
+//weaponHardpoints12 = "hp30"
+
+// Hardpoints to hit for various systems and other locations.
+enginesTargetHardpoints = "hp36" "hp35" "hp38" "hp37" "hp49" "hp50" "hp41" "hp42" "hp43" "hp44" "hp39" "hp40"
+lifeSupportTargetHardpoints = "hp25" "hp27" "hp31" "hp32" "hp28" "hp48"
+weaponsTargetHardpoints = "hp03" "hp06" "hp07" "hp016" "hp17" "hp47" "hp22" "hp21" "hp05" "hp04" "hp19" "hp18" "hp29" "hp30"
+shieldGeneratorTargetHardpoints = "hp24" "hp34" "hp45" "hp46" "hp33"
+sensorsTargetHardpoints = "hp26" "hp29" "hp30" "hp25" "hp27"
+hullTargetHardpoints = "hp07" "hp06" "hp34"  "hp33" "hp45" "hp46" "hp31" "hp32" "hp48"
+criticalTargetHardpoints = "hp25" "hp27" "hp31" "hp32" "hp28" "hp36" "hp35" "hp24"
+//**********************************************************************
+
+
+//**********************************************************************
+//CREW STATUS MULTIPLIERS
+//The multiplier for the delay between shots for weapons while in yellow status
+weaponYellow = 1.0f
+
+//The multiplier for the delay between shots for weapons while in red status
+weaponRed = 0.75f
+//**********************************************************************
+
+
+
+//**********************************************************************
+//KEYMAP LABEL
+// Obsolete, use hotkeyLabel
+// keymapLabel = "kling_battle"
+hotkeyLabel = "HOTKEY_F4"
+
+//change the scale
+ScaleSOD = 0.7

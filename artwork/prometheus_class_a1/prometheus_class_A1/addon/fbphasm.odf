@@ -1,0 +1,39 @@
+#include "phaser.odf"
+
+//Name of the ODF file for the ordinance for this weapon
+ordName = "fbphaso"
+
+//Display name for this weapon
+wpnName = "Multi-targeting Phaser Array"
+tooltip = "Multi-targeting Phaser"
+verboseTooltip = "Targets multiple targets"
+
+// Special stuff
+special = 0
+
+//Maxiumum number of targets
+maxTargets = 3
+
+//Time Delay between shots
+shotDelay = 2.3f
+
+//Sound which is played when the weapon fires
+fireSound = "phfwea.wav"
+
+//Programming Stuff DO NOT CHANGE
+classLabel = "areacannon"
+
+//Should not be used
+//wpnReticle = "gblast"
+
+//UNKNOWN
+wpnPriority = 0
+
+//UNKNOWN
+wpnCategory = "ARCA"
+
+// 	HIT_EVERYONE = 0,
+//	HIT_ALLIES = 1,
+//	HIT_ENEMIES = 2
+hitCondition = 2
+

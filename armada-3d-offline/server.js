@@ -1,0 +1,1 @@
+import {WebSocketServer} from 'ws';import {attachRelay} from './relay.js';const wss=new WebSocketServer({host:'0.0.0.0',port:8787});attachRelay(wss);console.log('Armada 3D relay listening on ws://0.0.0.0:8787');

@@ -1,0 +1,154 @@
+#include "battle.odf"
+
+//Name of Ship class in Ship Display window & in edit mode & tooltip
+unitName = "Warbird Class"
+tooltip = "D'deridex Class Warbird - Shield Inversion Beam"
+verboseTooltip = "The D'deridex-class Warbird is one of the most advanced vessels in the Romulan Star Empire. It is equipped with a cloaking device, utilizes a forced quantum singularity as its power source and is highly maneuverable. For defense, she is equipped with three disruptor arrays, phasers, a plasma torpedo launcher, and strong shields."
+
+//Race which can build ship & starting race of ship
+race = "romulan"
+
+//Amount of time required to build ship
+buildTime = 80.0
+
+//Number of officers required to build this ship
+officerCost = 7
+
+//Number of crew required to build ship & Starting crew
+crewCost = 400
+
+//Dilithium Cost to build
+dilithiumCost = 800
+
+//Max Shield Strength & Begining Shield Strength <1000
+maxHealth = 775
+
+//Rate at which shield recharges (points per second... we think)
+shieldRate = 3.375
+
+//Maximum Value of Special Energy
+maxSpecialEnergy = 1000
+
+//Rate at which special energy recharges (points per second... we think)
+specialEnergyRate = 15
+
+//**********************************************************************
+
+//**********************************************************************
+//SHIP NAMES
+
+//Possible Craft Names
+possibleCraftNames = 
+        "Adjacian"    "Albius"     "Antius"     "Araram"
+        "Auleius"     "Cacivus"    "Clania"     "Clenos"
+        "Crolvius"    "Devoras"    "D'desedex"  "D'entin"
+        "D'ereq"      "D'seret"    "D'varian"   "D'vinn"
+        "Gannius"     "Hadargeros" "Irix"       "J'pax"
+        "Lacrius"     "Lhorakis"   "Ludelvius"  "Macro"
+        "Menvutus"    "Mereidex"   "Octius"     "Onus"
+        "Pacestius"   "Paeso"      "Pecassia"   "Pellecia"
+        "Plaurullius" "Querulbo"   "Rucorius"   "Saneraspis"
+        "Scrillius"   "Sedunius"   "Seganico"   "Sia"
+        "Sistius"     "Sulvian"    "Sutian"     "Suttius"
+        "S'tema"      "Tabodus"    "Telbostius" "Tridonius"
+        "Trocus"      "Tuttialius" "T'deret"    "T'dir"
+        "T'salvan"    "Vadenius"   "Vattilius"  "Vencus"
+        "Vicilius"    "Vilus"      "Visis"      "Vopputus"
+        "Votantius"   "Vrelnec"    "V'ashan"    "V'rela"
+	"Sakti"  
+
+
+//**********************************************************************
+//ART PARAMETERS & WEAPON NAMES
+
+// Phaser
+weapon1 = "rbphas"
+weaponHardpoints1 = "hp01"
+	
+// Photon Torpedo
+weapon2 = "rbphot"
+weaponHardpoints2 = "hp01"
+
+// Pulse Disruptor
+weapon3 = "rbpulse3"
+weaponHardpoints3 = "hp36"
+
+// Pulse Disruptor
+weapon4 = "rbpulse3"
+weaponHardpoints4 = "hp37"
+
+// Pulse Disruptor
+weapon5 = "rbpulse3"
+weaponHardpoints5 = "hp38"
+
+// Pulse Disruptor
+weapon6 = "rbpulse3"
+weaponHardpoints6 = "hp39"
+
+// Heavy Pulse Disruptor
+weapon7 = "rbpulse2"
+weaponHardpoints7 = "hp40"
+
+// Heavy Pulse Disruptor
+weapon8 = "rbpulse2"
+weaponHardpoints8 = "hp41"
+
+// Heavy Pulse Disruptor
+weapon9 = "rbpulse2"
+weaponHardpoints9 = "hp01"
+
+// Cloaking Device
+weapon10 = "grcloak"
+weaponHardpoints10 = "hp01"
+
+// Shield Inversion Field
+weapon11 = "gshieldi"
+weaponHardpoints11 = "hp01" "hp07"
+
+// Self Destruct
+weapon12 = "gselfdes"
+weaponHardpoints12 = "hp01"
+
+// Hardpoints to hit for various systems and other locations.
+
+enginesTargetHardpoints = "hp16" "hp17" "hp42" "hp43" "hp45"
+lifeSupportTargetHardpoints = "hp08" "hp12" "hp13" "hp14" "hp15" "hp26"
+weaponsTargetHardpoints = "hp01" "hp36" "hp37" "hp38" "hp39" "hp40" "hp41"
+shieldGeneratorTargetHardpoints = "hp02" "hp03" "hp04" "hp07" "hp12" "hp13"
+sensorsTargetHardpoints = "hp05" "hp06" "hp14" "hp22" "hp29" "hp30"
+hullTargetHardpoints = "hp09" "hp10"  "hp12" "hp14" "hp15" "hp18" "hp20" "hp22"
+criticalTargetHardpoints = "hp07" "hp09" "hp11" "hp13" "hp17" "hp19" "hp21" "hp23"
+
+//**********************************************************************
+
+
+//**********************************************************************
+//AI system parameters
+//These parameters influence how the AI evaluates and compares craft.
+
+//An abstract number that represents how much extra strength must be
+//used to attack this craft due to its weapons. 
+// (0.0=no weapons, 0.5 = average weapons, 1.0=many good weapons)
+attackPower = 1.00f
+
+//The normalized intrinsic value of a target.  High value craft make good
+//attack targets. (0.0=lowest value, 1.0=highest value)
+intrinsicValue = 0.50f
+
+//**********************************************************************
+
+//**********************************************************************
+//CREW STATUS MULTIPLIERS
+//The multiplier for the delay between shots for weapons while in yellow status
+weaponYellow = 1.5f
+
+//The multiplier for the delay between shots for weapons while in red status
+weaponRed = 2.0f
+//**********************************************************************
+
+//change the scale
+ScaleSOD = 0.6
+
+//**********************************************************************
+//KEYMAP LABEL
+keymapLabel = "rom_battle"

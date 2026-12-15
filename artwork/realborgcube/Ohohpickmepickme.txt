@@ -1,0 +1,30 @@
+This is for Star Trek Armada II 
+
+It's a real Borg Cube maybe to real?
+
+I’m new at this so bare with me.
+
+bbattle1.SOD --- file goes in armada/sod directory
+
+borgcube.tga --- has a Alpha Channel in witch means the green parts will light up in the dark goes in the --- armada/texture/rgb directory
+
+borgcube.tganolight --- has no Alpha Channel witch means the ship will look the same in the dark as it does in the light, if you would like to use this one then you will have to rename the file to borgcube.tga and put in the --- armada/texture/rgb directory
+
+bbattle1.odf   --- since I used the same SOD file that came with the game you can use the original ODF file if not you can use your own goes in the --- armada/addon directory
+
+CREDIT
+SOD: From the Game 
+TEXTURE: From the Star Trek The Next Generation Sketch Book The Movies 
+
+All Put together by Netvolts
+
+
+Copyright and Distribution Permissions
+--------------------------------------
+THIS IS NOT MADE, DISTRIBUTED, OR SUPPORTED BY ACTIVISION
+ TM & (C) ACTIVISION & PARAMOUNT PICTURES.
+
+Copyright notices: 
+
+Star Trek, Star Trek Armada II, Star Trek: Deep Space Nine, Star Trek: The Next Generation,
+Star Trek: Voyager (and the various logo devices used in them) are copyright Paramount Pictures, as are the characters, related images, and sound from the productions. 

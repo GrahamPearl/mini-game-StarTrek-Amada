@@ -1,0 +1,135 @@
+#include "frigate.odf"
+
+//MAIN DESIGN PARAMETERS
+
+//Race which can build ship & starting race of ship
+race = "klingon"
+
+//Name of Ship class in Ship Display window & in edit mode & tooltip
+unitName = "Nuq'daj Class"
+
+//tooltips
+tooltip = "Nuq'daj Class"
+verboseTooltip = "The Nuq'daj Class advanced frigate was built as a replacement for the aging K'tinga and D7 refits. The new design boasts an advanced power distribution network allowing for greatly improved weapons and shielding."
+
+//Amount of time required to build ship
+buildTime = 24.0
+
+//Number of officers required to build this ship
+officerCost = 7
+
+//Number of crew required to build ship & Starting crew
+crewCost = 200
+
+//Dilithium Cost to build
+dilithiumCost = 160
+
+//Metal Cost to build
+metalCost = 40
+
+//Max Shield Strength & Begining Shield Strength <500
+maxHealth = 320
+
+// Hitpoints
+
+shieldGeneratorHitPoints = 70
+enginesHitPoints = 70
+weaponsHitPoints = 75
+lifeSupportHitPoints = 70
+sensorsHitPoints = 70
+
+//Rate at which shield recharges (points per second... we think)
+shieldRate = 1.65
+
+//Maximum Value of Special Energy
+maxSpecialEnergy = 1000
+
+//Rate at which special energy recharges (points per second... we think)
+specialEnergyRate = 15
+
+//**********************************************************************
+//SHIP NAMES
+
+//Possible Craft Names
+possibleCraftNames = 
+	"IKS Daghaj'a" "IKS Nuq'daj" "IKS Nuqjatlh" "IKS Nodlljwo"
+	"IKS Mu'qaD" "IKS Hab Quch" "IKS Nijbogh" "IKS Qapla'jImaw"
+ 	"IKS Supawpu" "IKS QuvDaq" "IKS Lurghvetlh" "IKS JaghHeyvam"
+ 	"IKS QaHeQnes" "IKS SoHvad" "IKS DaHa'qu'mo" "IKS Ha'ghach"
+ 	"IKS Ash'Nazg" "IKS Yaghna" "IKS DaHaghmoH" "IKS RurmeH"
+ 	"IKS SoQ Quaw'Dl" "IKS QaSlahHbe" "IKS PuqloD" "IKS Butlh"
+
+
+
+
+//**********************************************************************
+//ART PARAMETERS & WEAPON NAMES
+
+// Phaser
+weapon1 = "kc1phas"
+weaponHardpoints1 = "hp03"  "hp05"
+
+// Photon
+weapon2 = "kfphot"
+weaponhardpoints2 =  "hp04"
+
+// Weapon Enhancer
+weapon3 = "wenhance"
+weaponHardpoints3 = "hp22"
+
+weapon4 = "gdchant"
+weaponHardpoints4 = "hp21"
+
+weapon5 = "gselfdes"
+weaponHardpoints5 = "hp23" "hp24"
+
+//weapon6 = "kc3pulse"
+//weaponHardpoints6 = "hp06"
+
+// Pulse Phaser
+//weapon7 = "kc3pulse"
+//weaponHardpoints7 = "hp07"
+
+
+//Hardpoints to hit for various systems and other locations.
+enginesTargetHardpoints = "hp19" "hp20" "hp12" "hp11" "hp10" "hp09" "hp13" "hp14"
+lifeSupportTargetHardpoints = "hp15" "hp16" "hp17" "hp08" "hp18"
+weaponsTargetHardpoints = "hp01" "hp02" "hp03" "hp04" "hp05" "hp06" "hp07" "hp21" "hp22"
+shieldGeneratorTargetHardpoints = "hp16" "hp17" "hp18" "hp25" "hp26"
+sensorsTargetHardpoints = "hp23" "hp24" "hp14" "hp13" "hp08"
+hullTargetHardpoints = "hp25" "hp26" "hp27"  "hp28" "hp23" "hp24" "hp15" "hp21" "hp22"
+criticalTargetHardpoints = "hp15" "hp16" "hp17" "hp08" "hp09" "hp10" "hp23" "hp24"
+
+
+
+//**********************************************************************
+//AI system parameters
+//These parameters influence how the AI evaluates and compares craft.
+
+//An abstract number that represents how much extra strength must be
+//used to attack this craft due to its weapons. 
+// (0.0=no weapons, 0.5 = average weapons, 1.0=many good weapons)
+attackPower = 0.50f
+
+//The normalized intrinsic value of a target.  High value craft make good
+//attack targets. (0.0=lowest value, 1.0=highest value)
+intrinsicValue = 0.50f
+
+//**********************************************************************
+
+//**********************************************************************
+//CREW STATUS MULTIPLIERS
+//The multiplier for the delay between shots for weapons while in yellow status
+weaponYellow = 1.0f
+
+//The multiplier for the delay between shots for weapons while in red status
+weaponRed = 1.0f
+//**********************************************************************
+scalesod = 0.3
+//**********************************************************************
+//KEYMAP LABEL
+// Obsolete, use hotkeyLabel
+// keymapLabel = "placeholder"
+hotkeyLabel = "HOTKEY_F1"
+
+

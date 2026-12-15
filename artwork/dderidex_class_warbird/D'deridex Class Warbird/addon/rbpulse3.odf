@@ -1,0 +1,17 @@
+#include "pulse.odf"
+
+//Name of the ODF file for the ordinance for this weapon
+ordName = "rdpuls3o"
+
+//Display name for this weapon
+wpnName = "Pulse"
+
+//Time Delay between shots
+shotDelay = 2.0
+
+// Range within which the weapon will fire.
+range = 300.0f
+
+//Sound which is played when the weapon fires
+fireSound = "pprwea.wav"
+

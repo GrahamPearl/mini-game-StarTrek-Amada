@@ -1,0 +1,121 @@
+#include "cruise1.odf"
+
+//Name of Ship class in Ship Display window & in edit mode & tooltip
+unitName = "Noh'pln'hor Class"
+
+//tooltips
+tooltip = "Noh'pln'hor Class - Light Cruiser"
+verboseTooltip = "The Noh'pln'hor Class is a lighter and cheaper alternative to the Vorcha Cruiser, that was only in production for a brief time durin the early Cardassian skirmish. Originally designed to serve as a support cruiser to bolster the front lines, it was soon replaced by newer advanced designs. The few that remain in service of this outdated ship are often seen serving as armed prison transports."
+
+//Race which can build ship & starting race of ship
+race = "klingon"
+
+//Amount of time required to build ship
+buildTime = 20.0
+
+//Number of officers required to build this ship
+officerCost = 7
+
+//Number of crew required to build ship & Starting crew
+crewCost = 150
+
+//Dilithium Cost to build
+dilithiumCost = 220
+
+//Metal Cost to build
+metalCost = 40
+
+//Max Shield Strength & Begining Shield Strength <500
+maxHealth = 285
+
+// Hitpoints
+
+shieldGeneratorHitPoints = 60
+enginesHitPoints = 60
+weaponsHitPoints = 70
+lifeSupportHitPoints = 53
+sensorsHitPoints = 53
+
+//Rate at which shield recharges (points per second... we think)
+shieldRate = 1.20
+
+//Maximum Value of Special Energy
+maxSpecialEnergy = 1000
+
+//Rate at which special energy recharges (points per second... we think)
+specialEnergyRate = 10
+
+
+//**********************************************************************
+//SHIP NAMES
+
+//Possible Craft Names
+possibleCraftNames = 
+	"IKS Poj'qumpa"  "IKS JorwI'Hegh" "IKS May'morgh" "IKS SIH'chor"
+	"IKS Noh'pln'hor" "IKS DaSpu'Dal" "IKS Yab'loD" "IKS Qogh'a'Huy"
+	"IKS 'TlhuH" "IKS QueloDmI'" "IKS Chen'a'meQ" "IKS 'Ach loDnI'"
+	"IKS Waq'bach" "IKS Qigh'yoD" "IKS Dop'puS" "IKS Qit'ong"
+	"IKS Vum'ghargh" "IKS PIvghor" "IKS Bej'joq" "IKS MaHmuSSoH"
+	"IKS Hurgh'a'" "IKS Mep'reH" "IKS Qay'lIng" "IKS DaQ'Qat"
+	"IKS RoghvaH" "IKS BighHa'" "IKS HoSghaj" "IKS VatlhvI'"
+	"IKS Nagh'nuS" "IKS Hej'leng" "IKS LengwI'qet" "IKS BortaS'tej"
+	"IKS Nav'Don" "IKS Nong'ngIv" "IKS Qap'Hurgh" "IKS Vup'Quj" 
+
+//**********************************************************************
+//ART PARAMETERS & WEAPON NAMES
+
+// Disruptor
+weapon1 = "kc2phas"
+weaponHardpoints1 = "hp04" "hp19" "hp05" "hp06"
+
+// Cloaking Device
+weapon2 = "gkcloak"
+weaponHardpoints2 = "hp15"
+
+// Polaron Torpedo
+weapon3 = "gpoleron"
+weaponHardpoints3 = "hp28"
+
+weapon4 = "kc2phot"
+weaponHardpoints4 = "hp03"
+
+
+// Hardpoints to hit for various systems and other locations.
+enginesTargetHardpoints = "hp10" "hp09" "hp11" "hp12" "hp13" "hp14"
+lifeSupportTargetHardpoints = "hp07" "hp16" "hp24" "hp25" "hp08"
+weaponsTargetHardpoints = "hp01" "hp02" "hp03" "hp04" "hp05" "hp06" "hp28"
+shieldGeneratorTargetHardpoints = "hp15" "hp23" "hp22" "hp08" "hp28"
+sensorsTargetHardpoints = "hp17" "hp18" "hp07" "hp26" "hp27"
+hullTargetHardpoints = "hp07" "hp08" "hp24"  "hp25" "hp26" "hp27" "hp17" "hp18" "hp23" "hp22"
+criticalTargetHardpoints = "hp07" "hp09" "hp10" "hp11" "hp12" "hp08" "hp20" "hp21"
+
+//**********************************************************************
+//AI system parameters
+//These parameters influence how the AI evaluates and compares craft.
+
+//An abstract number that represents how much extra strength must be
+//used to attack this craft due to its weapons. 
+// (0.0=no weapons, 0.5 = average weapons, 1.0=many good weapons)
+attackPower = 0.75f
+
+//The normalized intrinsic value of a target.  High value craft make good
+//attack targets. (0.0=lowest value, 1.0=highest value)
+intrinsicValue = 0.30f
+
+//**********************************************************************
+
+//**********************************************************************
+//CREW STATUS MULTIPLIERS
+//The multiplier for the delay between shots for weapons while in yellow status
+weaponYellow = 1.0f
+
+//The multiplier for the delay between shots for weapons while in red status
+weaponRed = 0.75f
+//**********************************************************************
+scalesod = 0.2
+//**********************************************************************
+//KEYMAP LABEL
+// Obsolete, use hotkeyLabel
+// keymapLabel = "kling_photon"
+hotkeyLabel = "HOTKEY_F4"
+

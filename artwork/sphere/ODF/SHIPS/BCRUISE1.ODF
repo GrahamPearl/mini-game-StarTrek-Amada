@@ -1,0 +1,131 @@
+#include "cruise1.odf"
+
+//Name of Ship class in Ship Display window & in edit mode & tooltip
+unitName = "Sphere"
+
+//tooltips
+tooltip = "BORG_CRUISE1"
+verboseTooltip = "BORG_CRUISE1_V"
+
+//Race which can build ship & starting race of ship
+race = "borg"
+
+//Amount of time required to build ship
+buildTime = 12.0
+
+//Number of officers required to build this ship
+officerCost = 8
+
+//Number of crew required to build ship & Starting crew
+crewCost = 250
+
+//Dilithium Cost to build
+dilithiumCost = 180
+
+//Metal Cost to build
+metalCost = 0
+
+//Max Shield Strength & Begining Shield Strength <500
+maxHealth = 180
+
+// Hitpoints
+
+shieldGeneratorHitPoints = 32
+enginesHitPoints = 32
+weaponsHitPoints = 32
+lifeSupportHitPoints = 32
+sensorsHitPoints = 32
+
+//Rate at which shield recharges (points per second... we think)
+shieldRate = 3.0
+
+//Maximum Value of Special Energy
+maxSpecialEnergy = 1000
+
+//Rate at which special energy recharges (points per second... we think)
+specialEnergyRate = 10
+
+//**********************************************************************
+//SHIP NAMES
+
+//Possible Craft Names
+possibleCraftNames = 
+	"U-1228" "U-1233" "U-1236" "U-1238" "U-1272" "U-1277" "U-1301" 
+        "U-1307" "U-1405" "U-1407" "U-2321" "U-2322" "U-2327" "U-2329" 
+        "U-2332" "U-2333" "U-2337" "U-2341" "U-2350" "U-2355" "U-2360" 
+        "U-2365" "U-2371" "U-2501" "U-2508" "U-2511" "U-2517" "U-522"  
+        "U-2537" "U-2543" "U-3002" "U-3007" "U-3013" "U-3027" "U-3040" 
+        "U-3050" "U-3501" "U-3507" "U-3513" "U-3527" "U-3533" "U-4701" 
+        "U-4707" "U-5001" "U-5100" "U-2527"
+
+//**********************************************************************
+
+//**********************************************************************
+//ART PARAMETERS & WEAPON NAMES
+
+// Phaser
+weapon1 = "bb3phas"
+weaponHardpoints1 = "hp01" "hp06" "hp11" "hp16" 
+
+// Regeneration
+weapon2 = "gregen"
+weaponHardpoints2 = "hp01" 
+
+// Pulse 
+weapon3 = "bapulse"
+weaponHardpoint3 = "hp06" "hp07"
+
+// Shield Removing Torpedo
+weapon4 = "bsrphot"
+weaponHardpoints4 = "hp02" "hp08" "hp13" "hp17" 
+
+// Hardpoints to hit for various systems and other locations.
+enginesTargetHardpoints = "hp03" "hp08" "hp13" "hp18" "hp23" "hp28"
+lifeSupportTargetHardpoints = "hp03" "hp08" "hp13" "hp18" "hp23" "hp28"
+weaponsTargetHardpoints = "hp03" "hp08" "hp13" "hp18" "hp23" "hp28"
+shieldGeneratorTargetHardpoints = "hp03" "hp08" "hp13" "hp18" "hp23" "hp28"
+sensorsTargetHardpoints = "hp03" "hp08" "hp13" "hp18" "hp23" "hp28"
+hullTargetHardpoints = "hp03" "hp08" "hp13" "hp18" "hp23" "hp28"
+criticalTargetHardpoints = "hp01" 
+
+
+//**********************************************************************
+
+//**********************************************************************
+//AI system parameters
+//These parameters influence how the AI evaluates and compares craft.
+
+//An abstract number that represents how much extra strength must be
+//used to attack this craft due to its weapons. 
+// (0.0=no weapons, 0.5 = average weapons, 1.0=many good weapons)
+attackPower = 0.75f
+
+//The normalized intrinsic value of a target.  High value craft make good
+//attack targets. (0.0=lowest value, 1.0=highest value)
+intrinsicValue = 0.30f
+
+//**********************************************************************
+
+//**********************************************************************
+//CREW STATUS MULTIPLIERS
+//The multiplier for the delay between shots for weapons while in yellow status
+weaponYellow = 1.5f
+
+//The multiplier for the delay between shots for weapons while in red status
+weaponRed = 5.0f
+//**********************************************************************
+
+
+//PHYSICS PARAMETERS
+
+//physics file for all other physics stuff
+physicsFile = "bbatphys.odf"
+
+//**********************************************************************
+//KEYMAP LABEL
+// Obsolete, use hotkeyLabel
+// keymapLabel = "borg_photon"
+hotkeyLabel = "HOTKEY_F4"  
+
+ScaleSOD = 1.50
+

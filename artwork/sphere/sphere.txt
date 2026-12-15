@@ -1,0 +1,17 @@
+Borg Sphere
+by Twitch- simdoktor@aol.com
+
+The Borg Sphere was a little weak and useless.  I tried a higher-powered phaser and gave it a bit 
+more punch and a Borg anti-shield torpedo. It is not super but merely improved. All else is 
+standard but it works better. I retextured it with more detail.
+
+Back up your files then drag these  3 into the folders in the game by the same name.
+
+ODF/SHIPS
+bcruise1.odf
+
+SOD
+bcruise1.sod
+
+TEXTURES/RGB
+borgsph.tga

@@ -1,0 +1,57 @@
+ARMADA 3D — THIRD-PARTY ARTWORK CREDITS
+Release: v0.5.0
+
+Models and textures in public/legacy-models are local copies of supplied
+artwork. The game loads the MilkShape 3D source models listed below at runtime.
+Original Armada SOD files remain source assets; SOD is not loaded by this browser
+renderer. Credits and reuse notes are transcribed from the included pack readmes.
+
+KLINGON SHIP PACK (Armada II)
+Models: Avon.
+Original design concepts: Raven Night (Noh'pln'hor, Noh'pln'a', Ruv'LW);
+Avon (the other two ships).
+Textures: Red Dragon (Noh'pln'a' and Noh'pln'hor); Avon (all other textures).
+Texture editing and mapping: Avon.
+ODFs, buttons and other pack content: Avon.
+Additional thanks: Tycoon.
+Reuse: the pack readme permits re-release with relevant credit and says the
+freeware mod must not be used for commercial gain.
+Source artwork folder: artwork/avon_klingon_pack/Avon Klingon Pack/
+Runtime models: kdestroy2, kfrigate2, kcruise4, kcruise5, kbattle3 (.ms3d).
+
+BORG BATTLE PACK (Armada II)
+Models and textures: credited by the included readme to “me”; the author's
+name is not identified in the supplied readme.
+Reuse: the readme permits use in a mod with credit.
+Source artwork folder: artwork/borgbattlepack/Borgbattlepack/
+Runtime models: bbattle1, bbattle2, bbattle3, bbattle41701 (.ms3d).
+
+ROMULAN SHADOW CLASS
+Model and textures: credited to the author in the included readme; the name is
+not stated in that readme. ArmadaFiles identifies the Shadow upload author as
+Aad Moerman. The readme permits use in a mod with credit.
+Source artwork folder: artwork/rspecial_shadow_class/Rspecial/
+Runtime model: rspecial1204 (.ms3d).
+
+OTHER SUPPLIED ARMADA ARTWORK (SOD SOURCES NOT LOADED BY THIS RUNTIME)
+Federation Prometheus: model and textures by Icewolf132; original design by
+Paramount, designed by Rick Sternbach and CGI model by Foundation Imaging.
+The included readme states freeware and noncommercial use.
+Federation Interceptor: mesh by Pepperman; design by Stuart Baldwin (Narsil);
+textures by Stuart Baldwin (Narsil), with texture tweaking by Fallen Warrior.
+D'deridex Warbird: mesh by Neon; textures by TheFOrce; Armada I conversion by
+Pepperman. Original game interface assets credited to Activision and Mad Doc.
+D'tallax: original model and textures by Solid Snake; Armada conversion by
+Pepperman; ODF, build button and wireframe by Cabal (frostmourn4).
+Romulan Shadow SOD package: Aad Moerman, as credited above.
+Borg Sphere: model by Twitch (Simdoktor); retexture by Twitch.
+Real Borg Cube texture and assembly: Netvolts; the included readme says the SOD
+is from the game. Do not treat that stock model as an original model by Netvolts.
+
+STAR TREK AND THIRD-PARTY RIGHTS
+Star Trek names, characters, designs and related marks belong to their
+respective rights holders, including Paramount. This fan-made game is not
+officially made, distributed, or supported by Paramount, Activision, or Mad Doc.
+Please retain this notice and each source pack's readme when redistributing
+artwork. Follow each author's terms; where the supplied readme restricts an
+asset to noncommercial use, that restriction applies to that asset.

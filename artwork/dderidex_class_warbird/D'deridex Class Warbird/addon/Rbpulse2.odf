@@ -1,0 +1,24 @@
+#include "pulse.odf"
+
+//Name of the ODF file for the ordinance for this weapon
+ordName = "rbpuls2o"
+
+//Display name for this weapon
+wpnName = "Pulse"
+
+//Time Delay between shots
+shotDelay = 4.5
+
+// Range within which the weapon will fire.
+range = 300.0f
+
+// Percent chance of hitting the target.
+//Can be applied to specific ships in format default "shipname.odf" 0.9 (this is a percentage)
+hitChance = 1.0
+
+// Restrict the Fire Arc
+restrictFireArc = 0
+
+//Sound which is played when the weapon fires
+fireSound = "pprwea.wav"
+

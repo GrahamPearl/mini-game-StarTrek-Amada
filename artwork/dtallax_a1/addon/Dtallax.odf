@@ -1,0 +1,119 @@
+#include "battle.odf"
+
+//Name of Ship class in Ship Display window & in edit mode & tooltip
+unitName = "D'tallax Class"
+tooltip = "D'tallax Class - Shield Inversion Beam"
+//verboseTooltip = "WRITE ME"
+
+//Race which can build ship & starting race of ship
+race = "romulan"
+
+//Amount of time required to build ship
+buildTime = 90.0
+
+//Number of officers required to build this ship
+officerCost = 8
+
+//Number of crew required to build ship & Starting crew
+crewCost = 400
+
+//Dilithium Cost to build
+dilithiumCost = 1000
+
+//Max Shield Strength & Begining Shield Strength <1000
+maxHealth = 1200
+
+//Rate at which shield recharges (points per second... we think)
+shieldRate = 3.375
+
+//Maximum Value of Special Energy
+maxSpecialEnergy = 1000
+
+//Rate at which special energy recharges (points per second... we think)
+specialEnergyRate = 15
+
+//**********************************************************************
+
+//**********************************************************************
+//SHIP NAMES
+
+//Possible Craft Names
+possibleCraftNames = 
+	"Devoras" "Antius" "Irix" "Mereidex"
+	"Vrelnec" "J’pax" "D’ereq" "D’seret"
+	"D’varian" "T’deret" "T’dir" "T’salvan"
+	"S’tema" "V’ashan" "D’desedex" "D’teres" 
+	"D’vinn" "V’rela" "Araram" "D’entin"   
+
+
+//**********************************************************************
+//ART PARAMETERS & WEAPON NAMES
+
+// Phaser
+weapon1 = "rbphas"
+weaponHardpoints1 = "hp14" "hp15" "hp16" "hp17" "hp18" "hp19" "hp20"
+	
+// Photon Torpedo
+weapon2 = "rbphot"
+weaponHardpoints2 = "hp21" 
+
+// Cloaking Device
+weapon3 = "grcloak"
+weaponHardpoints3 = "hp22"
+
+// Shield Inversion Field
+weapon4 = "gshieldi"
+weaponHardpoints4 = "hp22"
+
+// Self Destruct
+weapon5 = "gselfdes"
+weaponHardpoints5 = "hp22"
+
+// Pulses
+weapon6 = "rdpulse"
+weaponHardpoints6 = "hp02"
+weapon7 = "rdpulse"
+weaponHardpoints7 = "hp03"
+
+// Hardpoints to hit for various systems and other locations.
+enginesTargetHardpoints = "hp01" "hp02" "hp03" "hp04" "hp05" "hp06" "hp07" "hp08" "hp09" "hp10" "hp11"
+lifeSupportTargetHardpoints = "hp01" "hp02" "hp03" "hp04" "hp05" "hp06" "hp07" "hp08" "hp09" "hp10" "hp11"
+weaponsTargetHardpoints = "hp01" "hp02" "hp03" "hp04" "hp05" "hp06" "hp07" "hp08" "hp09" "hp10" "hp11"
+shieldGeneratorTargetHardpoints = "hp01" "hp02" "hp03" "hp04" "hp05" "hp06" "hp07" "hp08" "hp09" "hp10" "hp11"
+sensorsTargetHardpoints = "hp01" "hp02" "hp03" "hp04" "hp05" "hp06" "hp07" "hp08" "hp09" "hp10" "hp11"
+hullTargetHardpoints = "hp01" "hp02" "hp03" "hp04" "hp05" "hp06" "hp07" "hp08" "hp09" "hp10" "hp11"
+criticalTargetHardpoints = "hp01" "hp02" "hp03" "hp04" "hp05" "hp06" "hp07" "hp08" "hp09" "hp10" "hp11"
+
+//**********************************************************************
+
+
+//**********************************************************************
+//AI system parameters
+//These parameters influence how the AI evaluates and compares craft.
+
+//An abstract number that represents how much extra strength must be
+//used to attack this craft due to its weapons. 
+// (0.0=no weapons, 0.5 = average weapons, 1.0=many good weapons)
+attackPower = 1.00f
+
+//The normalized intrinsic value of a target.  High value craft make good
+//attack targets. (0.0=lowest value, 1.0=highest value)
+intrinsicValue = 0.50f
+
+//**********************************************************************
+
+//**********************************************************************
+//CREW STATUS MULTIPLIERS
+//The multiplier for the delay between shots for weapons while in yellow status
+weaponYellow = 1.5f
+
+//The multiplier for the delay between shots for weapons while in red status
+weaponRed = 2.0f
+//**********************************************************************
+
+//change the scale
+ScaleSOD = 1.5
+
+//**********************************************************************
+//KEYMAP LABEL
+keymapLabel = "rom_battle"

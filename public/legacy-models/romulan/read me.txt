@@ -1,0 +1,70 @@
+Shadow class rspecial
+
+This is my version of the Romulan Shadow Class. I tried to stay close to the original model. I intend to replace the stock models, which I think
+are in need of a replacment.
+
+Important Note:
+Make a backup of your existing files, because the files in this folder will overwrite the stock files!
+
+Credits:
+
+As allways, thanks to Wrath of Achilles for his Texture Tutorial and Major A Payne for his SodTutorial. 
+
+All meshes, textures, etc are by me. 
+
+The Odf files are edited stock files.
+
+Please note:
+I cannot be hold responsible for any damage or problems otherwise regarding this model. 
+
+
+You may use this ship in your mod, just give credit where its do. 
+
+
+Thank you for downloading.
+
+****************************************************************************************
+Installation instructions
+
+put the sod files into the sod folder, (When prompted to overwrite, click 'yes'), 
+and the tga into the texture RGB folder (When prompted to overwrite, click 'yes'). 
+( I include the MS3D files for those who are interested.)
+
+Open Bitmaps --> open Admiralslog --> open ShipImages and put the image there (When prompted to overwrite, click 'yes'). 
+
+Open the ODF folder -->
+Put the odf file into the odf ship folder of Armada II. When prompted to overwrite, click 'yes'. 
+
+****************************************
+Open Sprites --> open gui_global
+
+find the lines:
+
+#Romulan Wireframes
+
+@reference=256
+
+delete the next lines:
+
+rspecialw1			romwireframe02	0	144	48	48		
+rspecialw2			romwireframe02	48	144	48	48		
+rspecialw3			romwireframe02	96	144	48	48		
+rspecialw4			romwireframe02	144	144	48	48		
+rspecialw5			romwireframe02	192	144	48	48
+
+
+find:
+
+#Romulan Wireframes
+
+@reference=128 (if not present, just add the reference)
+
+add below that list:
+
+rspecialw1			wfrspecial		0	0	128	128
+
+********************************************************************
+
+
+That's it!
+

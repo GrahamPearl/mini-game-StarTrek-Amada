@@ -1,0 +1,157 @@
+
+#include "battle.odf"
+
+//Name of Ship class in Ship Display window & in edit mode & tooltip
+unitName = "Tactical Cube"
+
+//tooltips
+tooltip = "BORG_BATTLE2"
+verboseTooltip = "BORG_BATTLE2_V"
+
+//Race which can build ship & starting race of ship
+race = "borg"
+
+//Amount of time required to build ship
+buildTime = 40.0
+
+//Number of officers required to build this ship
+officerCost = 12
+
+//Number of crew required to build ship & Starting crew
+crewCost = 700
+
+// don't use the horrible old % crew loss on damage
+saneCrewLossMethod = 1
+
+//Dilithium Cost to build
+dilithiumCost = 700
+
+//Metal Cost to build
+metalCost = 150
+
+//Max Shield Strength & Begining Shield Strength <500
+maxHealth = 1800
+
+// max number of assimilated weapons
+maxExtraWeapons = 2
+
+// Hitpoints
+
+shieldGeneratorHitPoints = 320
+enginesHitPoints = 320
+weaponsHitPoints = 400
+lifeSupportHitPoints = 320
+sensorsHitPoints = 320
+
+//Rate at which shield recharges (points per second... we think)
+shieldRate = 16
+
+//Maximum Value of Special Energy
+maxSpecialEnergy = 2000
+
+//Rate at which special energy recharges (points per second... we think)
+specialEnergyRate = 32
+
+//**********************************************************************
+
+//**********************************************************************
+rangeScan = 950.0f
+
+//**********************************************************************
+//SHIP NAMES
+
+//Possible Craft Names
+possibleCraftNames = 
+	"C954-16743" "C954-39652" "C954-56718" "C954-46577"
+	"C954-58648" "C954-13448" "C954-79719" "C954-10868"
+	"C954-35844" "C954-53388" "C954-73544" "C954-63384"
+	"C954-92344" "C954-74597" "C954-76587" "C954-71577"
+	"C954-25962" "C954-16475" "C954-59871" "C954-24635"
+	"C954-44575" "C954-95682" "C954-06764" "C954-36691"
+
+//**********************************************************************
+
+
+//**********************************************************************
+//ART PARAMETERS & WEAPON NAMES
+
+// Phaser
+weapon1 = "bmphas"
+weaponHardpoints1 = "hp01" "hp06" "hp11" "hp16" "hp21" "hp26" 
+
+// Phaser
+weapon2 = "bmphas"
+weaponHardpoints2 = "hp05" "hp10" "hp15" "hp24"
+	
+// Photon Torpedo
+weapon3 = "bmphot"
+weaponHardpoints3 = "hp02" "hp07" "hp12" "hp17" "hp22" "hp27"
+
+// Holding Beam
+weapon4 = "gholdbm"
+weaponHardpoints4 = "hp03" "hp08" "hp13" "hp18" "hp23" "hp28"
+
+//Self Destruct
+weapon5 = "gselfdes"
+weaponHardpoints5 = "hp30"
+
+// Technology Assimilation Beam
+weapon6 = "gTechAssimBeam"
+weaponHardpoints6 = "hp04" "hp09" "hp14" "hp19" "hp24" "hp29"
+
+// Tactical Fusion Cube Integrator, fuses 4 cubes into tactical fusion cube.
+weapon7 = "gtcubeintegrator"
+weaponHardpoints7 = "hp01" "hp06" "hp11" "hp16" "hp21" "hp26"
+
+
+// Hardpoints to hit for various systems and other locations.
+enginesTargetHardpoints = "hp06" "hp07" "hp08" "hp09" "hp10"
+lifeSupportTargetHardpoints = "hp11" "hp12" "hp13" "hp14" "hp15"
+weaponsTargetHardpoints = "hp01" "hp02" "hp03" "hp04" "hp05"
+shieldGeneratorTargetHardpoints = "hp16" "hp17" "hp18" "hp19" "hp20"
+sensorsTargetHardpoints = "hp21" "hp22" "hp23" "hp24" "hp25"
+hullTargetHardpoints = "hp06"
+criticalTargetHardpoints = "hp01"
+
+//**********************************************************************
+
+//**********************************************************************
+//AI system parameters
+//These parameters influence how the AI evaluates and compares craft.
+
+//An abstract number that represents how much extra strength must be
+//used to attack this craft due to its weapons. 
+// (0.0=no weapons, 0.5 = average weapons, 1.0=many good weapons)
+attackPower = 4.00f
+
+//The normalized intrinsic value of a target.  High value craft make good
+//attack targets. (0.0=lowest value, 1.0=highest value)
+intrinsicValue = 1.0f
+
+//**********************************************************************
+
+//**********************************************************************
+//CREW STATUS MULTIPLIERS
+//The multiplier for the delay between shots for weapons while in yellow status
+weaponYellow = 1.5f
+
+//The multiplier for the delay between shots for weapons while in red status
+weaponRed = 5.0f
+//**********************************************************************
+
+
+//**********************************************************************
+//PHYSICS PARAMETERS
+
+//physics file for all other physics stuff
+physicsFile = "bbatphys.odf"
+
+//John avoidance stuff DO NOT CHANGE
+avoidanceClass = 9
+//**********************************************************************
+//KEYMAP LABEL
+// Obsolete, use hotkeyLabel
+// keymapLabel = "borg_battle"
+hotkeyLabel = "HOTKEY_F4"
+
+ScaleSOD = 1.55 

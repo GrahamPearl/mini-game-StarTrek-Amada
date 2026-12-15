@@ -1,0 +1,128 @@
+#include "destroy.odf"
+
+//Name of Ship class in Ship Display window & in edit mode & tooltip
+unitName = "Interceptor Class"
+
+//tooltips
+tooltip = "Interceptor Class"
+verboseTooltip = " The Interceptor class starship is an accumulation of five years of research and development and the beginning of developing new ships and weapons to stop overwhelming forces, such as the Borg, with out sacrificing the entire fleet."
+
+//Race which can build ship & starting race of ship
+race = "federation"
+
+//Amount of time required to build ship
+buildTime = 45.0
+
+//Number of officers required to build this ship
+officerCost = 8
+
+//Number of crew required to build ship & Starting crew
+crewCost = 250
+
+//Dilithium Cost to build
+dilithiumCost = 500
+
+//Max Shield Strength & Begining Shield Strength <500
+maxHealth = 330
+
+//SYSTEM HITPOINTS
+//These values are the hitpoint values of the systems
+//If the value is set to zero the ship does not have that system
+enginesHitPoints = 10
+lifeSupportHitPoints = 10
+weaponsHitPoints = 10
+shieldGeneratorHitPoints = 10
+sensorsHitPoints = 10
+
+//Rate at which shield recharges (points per second... we think)
+shieldRate = 1.75
+
+//Maximum Value of Special Energy
+maxSpecialEnergy = 1000
+
+//Rate at which special energy recharges (points per second... we think)
+specialEnergyRate = 10
+
+//**********************************************************************
+//SHIP NAMES
+
+//Possible Craft Names
+possibleCraftNames = 
+	"USS Interceptor" "USS Firefly" "USS Dauntless" "USS Stingray" "USS Protector"
+	"USS Millennium" "USS Buccaneer" "USS Raptor" "USS Highlander" "USS Falcon"
+	"USS Gladiator" "USS Repulse"
+
+//**********************************************************************
+//ART PARAMETERS & WEAPON NAMES
+
+// Pulse Phaser
+weapon1 = "dpulse2"
+weaponHardpoints1 = "hp01"
+
+// Pulse Phaser
+weapon2 = "dpulse2"
+weaponHardpoints2 = "hp02"
+
+// Phaser
+weapon3 = "fc1phas"
+weaponHardpoints3 = "hp03" "hp05" "hp07" "hp09" "hp11"
+
+// Phaser
+weapon4 = "fc1phas"
+weaponHardpoints4 = "hp04" "hp06" "hp08" "hp10" "hp12"
+
+// Photon Torpedo
+weapon5 = "fc1phot"
+weaponHardpoints5 = "hp13"
+
+// Hardpoints to hit for various systems and other locations.
+enginesTargetHardpoints = "hp14" "hp15" "hp16" "hp17" "hp18"
+lifeSupportTargetHardpoints = "hp11" "hp12" "hp13" "hp14" "hp15"
+weaponsTargetHardpoints = "hp01" "hp02" "hp03" "hp04" "hp05" "hp06" "hp07" "hp08" "hp09" "hp10" "hp11" "hp12" "hp13" 
+shieldGeneratorTargetHardpoints = "hp24" "hp25" "hp26" "hp27" "hp28"
+sensorsTargetHardpoints = "hp19" "hp20" "hp21" "hp22" "hp23"
+hullTargetHardpoints = "hp06" "hp08" "hp10"  "hp12" "hp14" "hp16"
+criticalTargetHardpoints = "hp07" "hp09" "hp11" "hp13" "hp17" "hp19"
+
+//**********************************************************************
+//AI system parameters
+//These parameters influence how the AI evaluates and compares craft.
+
+//An abstract number that represents how much extra strength must be
+//used to attack this craft due to its weapons. 
+// (0.0=no weapons, 0.5 = average weapons, 1.0=many good weapons)
+attackPower = 0.75f
+
+//The normalized intrinsic value of a target.  High value craft make good
+//attack targets. (0.0=lowest value, 1.0=highest value)
+intrinsicValue = 0.30f
+
+//**********************************************************************
+//CREW STATUS MULTIPLIERS
+//The multiplier for the delay between shots for weapons while in yellow status
+weaponYellow = 1.0f
+
+//The multiplier for the delay between shots for weapons while in red status
+weaponRed = 2.0f
+//**********************************************************************
+
+//**********************************************************************
+//PHYSICS PARAMETERS
+
+// Scripted 3D Attack paths
+attack_path0 = "p2.pth"
+attack_path1 = "p3.pth"
+
+//**********************************************************************
+//KEYMAP LABEL
+// Obsolete, use hotkeyLabel
+keymapLabel = "fed_destroyer"
+
+
+// let's make this a bit bigger
+ScaleSOD = 1.5
+
+
+
+
+

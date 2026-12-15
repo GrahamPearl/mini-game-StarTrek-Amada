@@ -1,0 +1,133 @@
+#include "destroy.odf"
+
+//Name of Ship class in Ship Display window & in edit mode & tooltip
+unitName = "Ruv'LW Class"
+
+//tooltips
+tooltip = "Ruv'LW Class"
+verboseTooltip = "Medium range destroyer created to supplement the Brel fleet by providing a ship with heavier armour and strength, whilst maintaining agility."
+
+//Race which can build ship & starting race of ship
+race = "klingon"
+
+//Amount of time required to build ship
+buildTime = 15.0
+
+//Number of officers required to build this ship
+officerCost = 8
+
+//Number of crew required to build ship & Starting crew
+crewCost = 46
+
+//Dilithium Cost to build
+dilithiumCost = 90
+
+//Metal Cost to build
+metalCost = 0
+
+//Max Shield Strength & Begining Shield Strength <500
+maxHealth = 120
+
+// Hitpoints
+
+shieldGeneratorHitPoints = 16
+enginesHitPoints = 14
+weaponsHitPoints = 22
+lifeSupportHitPoints = 16
+sensorsHitPoints = 14
+
+//Rate at which shield recharges (points per second... we think)
+shieldRate = 0.875			
+
+//Maximum Value of Special Energy
+maxSpecialEnergy = 1000
+
+//Rate at which special energy recharges (points per second... we think)
+specialEnergyRate = 10
+
+//**********************************************************************
+//SHIP NAMES
+
+//Possible Craft Names
+possibleCraftNames = 
+	"IKS Hurgh'ragh" "IKS TajHu'" "IKS Duy'Hub" "IKS Begh'poQ"
+	"IKS Wuv'a'tem" "IKS Deb'choS" "IKS Ghoch'ragh" "IKS Ghar'Qotlh"
+	"IKS Qugh'tung" "IKS Tu'a'rop" "IKS Nay'par" "IKS GhoH'Sot"
+	"IKS Do'Ha'" "IKS Jiyajbe'" "IKS VIghajbe'" "IKS Hijol'peng"
+	"IKS Mich'pagh" "IKS Qup'SoH" "IKS TlhIH'Hu" "IKS Hob'DIS"
+	"IKS Chong'pogh" "IKS TaD'moH" "IKS Huj'a'SIp" "IKS Dun'wo'"
+	"IKS Vut'bol" "IKS Maw'HeSwI'" "IKS QuHvaj'Qob" "IKS Tar'be'"
+	"IKS Qul'bIQ" "IKS Jib'lalDan" "IKS Hegh'QeDp" "IKS Hob'DIS"
+	"IKS Qap'ghargh" "IKS Luq'argh" "IKS PiqaD'nem" "IKS MajQa'be'"
+	"IKS Qut'Such" "IKS NaS'puchpa'" "IKS LoS'maH" "IKS Sap'leng"
+	"IKS JuS'mung" "IKS RaQpo'juS" "IKS SID'ghom" "IKS BIQ'a'ngo'"
+	"IKS BI'ngo'" "IKS Dom'SIS" "IKS Dakh'yi'DIL" "IKS Qo'"
+	"IKS Ylje'" "IKS Yaj'a'" "IKS Bllugh" "IKS Jol ylchu'"
+	"IKS Gho'be'" "IKS Doh'" "IKS TIQ'IwSev" "IKS TIH'Hich"
+	"IKS HuS'ngeb" "IKS BImoqu'" "IKS BInep" "IKS YijatlhQo'"
+	"Quoc'Truong"
+
+
+//**********************************************************************
+//ART PARAMETERS & WEAPON NAMES
+
+// Pulse Phaser
+weapon1 = "kdpulse"
+weaponHardpoints1 = "hp05" "hp07"
+
+// Pulse Phaser
+weapon2 = "kdpulse"
+weaponHardpoints2 = "hp06" "hp08"
+
+// Cloaking
+weapon3 = "gkcloak"
+weaponHardpoints3 = "hp16"
+
+// Gravity Mines
+weapon4 = "gdetectk"
+weaponHardpoints4 = "hp04" "hp05"
+
+// Photon Torpedos
+weapon5 = "kdphot"
+weaponHardpoints5 = "hp03" "hp19"
+
+
+// Hardpoints to hit for various systems and other locations.
+enginesTargetHardpoints = "hp09" "hp10" "hp11" "hp12" "hp13" "hp14" "hp18"
+lifeSupportTargetHardpoints = "hp11" "hp12" "hp20" "hp21" "hp15"
+weaponsTargetHardpoints = "hp01" "hp02" "hp03" "hp04" "hp05" "hp06" "hp07" "hp08" "hp19"
+shieldGeneratorTargetHardpoints = "hp16" "hp17" "hp22" "hp04" "hp15"
+sensorsTargetHardpoints = "hp25" "hp26" "hp28" "hp27" "hp22"
+hullTargetHardpoints = "hp23" "hp24" "hp25"  "hp26" "hp16" "hp17" "hp11" "hp12" "hp20" "hp21"
+criticalTargetHardpoints = "hp15" "hp20" "hp21" "hp18" "hp22" "hp10" "hp09" "hp04"
+
+//**********************************************************************
+//AI system parameters
+//These parameters influence how the AI evaluates and compares craft.
+
+//An abstract number that represents how much extra strength must be
+//used to attack this craft due to its weapons. 
+// (0.0=no weapons, 0.5 = average weapons, 1.0=many good weapons)
+attackPower = 0.25f
+
+//The normalized intrinsic value of a target.  High value craft make good
+//attack targets. (0.0=lowest value, 1.0=highest value)
+intrinsicValue = 0.25f
+
+//**********************************************************************
+
+//**********************************************************************
+//CREW STATUS MULTIPLIERS
+//The multiplier for the delay between shots for weapons while in yellow status
+weaponYellow = 1.0f
+
+//The multiplier for the delay between shots for weapons while in red status
+weaponRed = 0.75f
+//**********************************************************************
+
+scalesod = 0.225
+//**********************************************************************
+//KEYMAP LABEL
+// Obsolete, use hotkeyLabel
+// keymapLabel = "kling_destroyer"
+hotkeyLabel = "HOTKEY_F2"

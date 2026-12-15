@@ -1,0 +1,10 @@
+#include "phasero.odf"
+
+//The sprite which is used for this ordinance
+Sprite = "wrbeam2"
+
+//Phaser specific: this is the thickness of the beam
+//Radius = 5.0
+
+// Time to play through the animation for the sprite in seconds
+spriteDuration = 0.7

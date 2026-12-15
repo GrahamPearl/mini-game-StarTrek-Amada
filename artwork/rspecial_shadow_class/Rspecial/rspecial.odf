@@ -1,0 +1,142 @@
+#include "special.odf"
+
+//Name of Ship class in Ship Display window & in edit mode & tooltip
+unitName = "Shadow Class"
+
+//tooltips
+tooltip = "ROM_SPECIAL"
+verboseTooltip = "ROM_SPECIAL_V"
+
+//Race which can build ship & starting race of ship
+race = "romulan"
+
+//Amount of time required to build ship
+buildTime = 33.0
+
+//Number of officers required to build this ship
+officerCost = 10
+
+//Number of crew required to build ship & Starting crew
+crewCost = 300
+
+// don't use the horrible old % crew loss on damage
+saneCrewLossMethod = 1
+
+//Dilithium Cost to build
+dilithiumCost = 450
+
+//Metal cost to build
+metalCost = 150
+
+//Max Shield Strength & Begining Shield Strength <500
+maxHealth = 300
+
+// Hitpoints
+
+shieldGeneratorHitPoints = 60
+enginesHitPoints = 60
+weaponsHitPoints = 55
+lifeSupportHitPoints = 55
+sensorsHitPoints = 70
+
+//Rate at which shield recharges (points per second... we think)
+shieldRate = 3.0
+
+//Maximum Value of Special Energy
+maxSpecialEnergy = 1000
+
+//Rate at which special energy recharges (points per second... we think)
+specialEnergyRate = 15
+
+//**********************************************************************
+//SHIP NAMES
+
+//Possible Craft Names
+possibleCraftNames = 
+        "Alens"       "Ambonia"    "Annapus"    "Antonian"
+        "Apnex"       "Astia"      "Aulocius"   "Cacunius"
+        "Canolius"    "Celulius"   "Cilvates"   "Cliarius"
+        "Concinia"    "Cucinius"   "Droclex"    "D'relex"
+        "Flanganius"  "Floritius"  "Ganius"     "Hatelber"
+        "Lasuntelius" "Lipudrius"  "Lubiniusus" "Lurtius"
+        "Melvediulus" "Metalolius" "Miacus"     "Muruleius"
+        "Noserenius"  "Ontia"      "Ostadario"  
+        "Petoria"     "Pollulus"   "Salinius"   "Sanelius"
+        "Scercus"     "Scimemius"  "Senisius"   "Septilo"
+        "Setran"      "Sibalius"   "Stralatian" "S'entar"
+        "S'ten"       "S'var"      "Tatus"      "Tiuleius"
+        "Tribius"     "T'lassan"   "Valaeus"    "Vanollasius"
+        "Vathos"      "Vatistius"  "Vegus"      "Velutianus"
+        "Venar"       "Vicunia"    "Vinaeptius" "Vitallia"
+        "Viullus"     "Vuox"       "V'aator"    "V'mendon"
+
+//**********************************************************************
+//ART PARAMETERS & WEAPON NAMES
+
+// Phaser
+weapon1 = "rspphas"
+weaponHardpoints1 = "hp01" "hp02" "hp05"
+
+// Photon Torpedoes
+weapon2 = "rspphot"
+weaponHardpoints2 = "hp03" "hp04"
+
+// Psychonic Blast
+weapon3 = "gpsyblst"
+weaponHardpoints3 = "hp15" 
+
+// Phase Shift
+weapon4 = "gpcloak"
+weaponHardpoints4 = "hp26"
+
+// Holo-Emitter
+weapon5 = "gholoemt"
+weaponHardpoints5 = "hp27"
+
+// Energy Shield Converter
+weapon6 = "gesconv"
+weaponHardpoints6 = "hp28" "hp29" "hp30"
+
+//Self Destruct
+weapon7 = "gselfdes"
+weaponHardpoints7 = "hp28" "hp29" "hp30"
+
+// Hardpoints to hit for various systems and other locations.
+enginesTargetHardpoints = "hp06" "hp07" "hp08" "hp09" "hp10"
+lifeSupportTargetHardpoints = "hp11" "hp12" "hp13" "hp14" "hp15"
+weaponsTargetHardpoints = "hp01" "hp02" "hp03" "hp04" "hp05"
+shieldGeneratorTargetHardpoints = "hp16" "hp17" "hp18" "hp19" "hp20"
+sensorsTargetHardpoints = "hp21" "hp22" "hp23" "hp24" "hp25"
+hullTargetHardpoints = "hp06" "hp08" "hp10"  "hp12" "hp14" "hp16" "hp18" "hp20" "hp24" "hp25"
+criticalTargetHardpoints = "hp07" "hp09" "hp11" "hp13" "hp17" "hp19" "hp22" "hp23"
+
+//**********************************************************************
+//AI system parameters
+//These parameters influence how the AI evaluates and compares craft.
+
+//An abstract number that represents how much extra strength must be
+//used to attack this craft due to its weapons. 
+// (0.0=no weapons, 0.5 = average weapons, 1.0=many good weapons)
+attackPower = 0.60f
+
+//The normalized intrinsic value of a target.  High value craft make good
+//attack targets. (0.0=lowest value, 1.0=highest value)
+intrinsicValue = 0.50f
+
+//**********************************************************************
+
+//**********************************************************************
+//CREW STATUS MULTIPLIERS
+//The multiplier for the delay between shots for weapons while in yellow status
+weaponYellow = 1.5f
+
+//The multiplier for the delay between shots for weapons while in red status
+weaponRed = 2.0f
+//**********************************************************************
+
+//**********************************************************************
+//KEYMAP LABEL
+hotkeyLabel = "HOTKEY_F3"
+
+//change the scale
+ScaleSOD = 0.40

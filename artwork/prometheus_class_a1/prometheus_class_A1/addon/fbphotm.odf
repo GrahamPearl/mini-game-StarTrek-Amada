@@ -1,0 +1,38 @@
+#include "photon.odf"
+
+//Name of the ODF file for the ordinance for this weapon
+ordName = "photono"
+
+//Display name for this weapon
+wpnName = "Multiple Targeting Torpedeo Launcher"
+tooltip = "Multiple Targeting Torpedeo Launcher"
+
+//Time Delay between shots
+shotDelay = 1.3f
+
+// Mark this as a special weapon.
+special = 0
+
+//Maxiumum number of targets
+maxTargets = 3
+
+//Sound which is played when the weapon fires
+fireSound = "pofwea.wav"
+
+//Programming Stuff DO NOT CHANGE
+classLabel = "areacannon"
+
+//Should not be used
+//wpnReticle = "gblast"
+
+//UNKNOWN
+wpnPriority = 0
+
+//UNKNOWN
+wpnCategory = "ARCA"
+
+// 	HIT_EVERYONE = 0,
+//	HIT_ALLIES = 1,
+//	HIT_ENEMIES = 2
+hitCondition = 2
+
